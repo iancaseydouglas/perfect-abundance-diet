@@ -1,5 +1,7 @@
 # The Perfect Abundance Modular Diet: Book Publishing Proposal & Structural Roadmap
 
+> ← [Back to Main Guide](README.md)
+
 ## 1. Book Concept Assessment & Market Positioning
 
 The proposed book structure—a 50/50 hybrid combining an interactive, activity-driven modular shopping guide with a comprehensive whole-food recipe engine—is strategically brilliant, highly scalable, and commercially compelling.
@@ -286,3 +288,6 @@ The book is structured into four distinct parts that guide the reader from the c
 
 ### Phase 4: USDA Nutritional Database Verification (Weeks 9–10)
 * Run raw ingredient quantities through USDA FoodData Central to verify micronutrient yields against the analytical model.
+---
+
+> ← [Back to Main Guide](README.md) · 📋 [Appendix: Pathway Basket Selection & Weekly Frequency](perfect-abundance-basket-frequency-appendix.md)

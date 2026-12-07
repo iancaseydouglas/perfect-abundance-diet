@@ -6,7 +6,13 @@
 
 > **The Perfect Abundance Modular Diet** grows out of the philosophy of eating intact, unprocessed foods as nature intended. By cultivating **The Nine Source Baskets** in a single weekly grocery trip, you nourish a shared household ecosystem where family members can branch into or rotate their own **Nutritional Pathway** between **The Ocean Path**, **The Comfort Path**, **The Harvest Path**, and **The Monk's Path**. Every pathway yields full daily vitality across **The Four Pillars** (Complete Protein, Essential Fatty Acids, Essential Minerals, and Essential Vitamins) to sustain lasting health and flourish with total culinary freedom.
 
+
+<p align="center">
+  <img src="assets/master_ecosystem_triskelion.png" width="480" alt="The Perfect Abundance Master Emblem">
+</p>
+
 ---
+
 
 ## Nature's Original Table: Rethinking How We Eat
 
@@ -106,6 +112,8 @@ You shop by filling up **The Nine Source Baskets** once per week. From that sing
 
 An empowering, high-protein pathway for seafood lovers and dairy-free eaters who want to avoid cottage cheese and yogurt. It combines tinned sardines, oysters, wild salmon fillets, pasture eggs, roasted sweet potatoes, kale, berries, avocado, tahini, nori wraps, and nutritional yeast.
 
+> 📋 **[See Exact Weekly Basket Amounts & Frequencies for The Ocean Path](perfect-abundance-basket-frequency-appendix.md#21-the-ocean-path-dairy-free-marine--plant-protocol)**
+
 ![The Ocean Path Visual Overview](assets/infographic_path_ocean.png)
 
 ---
@@ -118,6 +126,8 @@ An empowering, high-protein pathway for seafood lovers and dairy-free eaters who
 </p>
 
 A rich, satisfying pathway for lovers of creamy breakfasts and high-satiety bowls. It pairs cultured A2 cottage cheese and fermented Skyr yogurt with wild fish three times a week, pasture eggs, steel-cut oats, sweet potatoes, black beans, kale, berries, and nutritional yeast.
+
+> 📋 **[See Exact Weekly Basket Amounts & Frequencies for The Comfort Path](perfect-abundance-basket-frequency-appendix.md#22-the-comfort-path-cultured-whole-dairy--reduced-fish-protocol)**
 
 ![The Comfort Path Visual Overview](assets/infographic_path_comfort.png)
 
@@ -132,6 +142,8 @@ A rich, satisfying pathway for lovers of creamy breakfasts and high-satiety bowl
 
 A plant-forward pathway for egg lovers and those who prefer minimal fish. It anchors daily meals on pasture eggs, lentils, black beans, chickpeas, sweet potatoes, greens, pepitas, tahini, avocado, and nutritional yeast—with fish enjoyed just once or twice a week as a simple marine stack.
 
+> 📋 **[See Exact Weekly Basket Amounts & Frequencies for The Harvest Path](perfect-abundance-basket-frequency-appendix.md#23-the-harvest-path-botanical-abundance--minimal-fish-protocol)**
+
 ![The Harvest Path Visual Overview](assets/infographic_path_harvest.png)
 
 ---
@@ -144,6 +156,8 @@ A plant-forward pathway for egg lovers and those who prefer minimal fish. It anc
 </p>
 
 A high-speed pathway for busy workweeks, travel, and minimalists who want zero kitchen friction. It focuses on a clean 4-ingredient bowl matrix (wild salmon/sardines + orange sweet potato + kale + blackberries/avocado) paired with pasture eggs and nutritional yeast for 10-minute prep.
+
+> 📋 **[See Exact Weekly Basket Amounts & Frequencies for The Monk's Path](perfect-abundance-basket-frequency-appendix.md#24-the-monks-path-minimalist-4-ingredient-speed-protocol)**
 
 ![The Monk's Path Visual Overview](assets/infographic_path_monk.png)
 
@@ -191,3 +205,4 @@ The Perfect Abundance Modular Diet proves that achieving optimal health does not
 Explore the complete publishing strategy, multi-path household rollout, 15-chapter book outline, and recipe development roadmap in the standalone document:
 
 * **[The Perfect Abundance Modular Diet: Book Publishing Proposal & Structural Roadmap](perfect-abundance-book-proposal.md)**
+* **[Appendix: Pathway Basket Selection, Required Amounts & Weekly Frequency](perfect-abundance-basket-frequency-appendix.md)**
