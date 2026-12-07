@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="assets/master_ecosystem_triskelion.png" width="512" alt="The Perfect Abundance Master Emblem">
+  <img src="assets/master_ecosystem_triskelion.png" width="640" alt="The Perfect Abundance Master Emblem">
 </p>
 
 > **The Perfect Abundance Modular Diet** grows out of the philosophy of eating intact, unprocessed foods as nature intended. By cultivating **The Nine Source Baskets** in a single weekly grocery trip, you nourish a shared household ecosystem where family members can branch into or rotate their own **Nutritional Pathway** between **The Ocean Path**, **The Comfort Path**, **The Harvest Path**, and **The Monk's Path**. Every pathway yields full daily vitality across **The Four Pillars** (Complete Protein, Essential Fatty Acids, Essential Minerals, and Essential Vitamins) to sustain lasting health and flourish with total culinary freedom.
