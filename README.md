@@ -1,7 +1,7 @@
-# The Perfect Abundance Modular Diet
+<h1 align="center">The Perfect Abundance Modular Diet</h1>
 
 <p align="center">
-  <img src="assets/badge_triskelion_master_perfect_abundance.png" width="240" alt="The Perfect Abundance Master Emblem">
+  <img src="assets/badge_triskelion_master_perfect_abundance.png" width="480" alt="The Perfect Abundance Master Emblem">
 </p>
 
 > **The Perfect Abundance Modular Diet** grows out of the philosophy of eating intact, unprocessed foods as nature intended. By cultivating **The Nine Source Baskets** in a single weekly grocery trip, you nourish a shared household ecosystem where family members can branch into or rotate their own **Nutritional Pathway** between **The Ocean Path**, **The Comfort Path**, **The Harvest Path**, and **The Monk's Path**. Every pathway yields full daily vitality across **The Four Pillars** (Complete Protein, Essential Fatty Acids, Essential Minerals, and Essential Vitamins) to sustain lasting health and flourish with total culinary freedom.
@@ -100,7 +100,9 @@ You shop by filling up **The Nine Source Baskets** once per week. From that sing
 ### 1. The Ocean Path
 *Pure Seafood, Pasture Eggs & Vibrant Plants (100% Dairy-Free)*
 
-![The Ocean Path Badge](assets/badge_triskelion_ocean_path.png)
+<p align="center">
+  <img src="assets/badge_triskelion_ocean_path.png" width="480" alt="The Ocean Path Badge">
+</p>
 
 An empowering, high-protein pathway for seafood lovers and dairy-free eaters who want to avoid cottage cheese and yogurt. It combines tinned sardines, oysters, wild salmon fillets, pasture eggs, roasted sweet potatoes, kale, berries, avocado, tahini, nori wraps, and nutritional yeast.
 
@@ -111,7 +113,9 @@ An empowering, high-protein pathway for seafood lovers and dairy-free eaters who
 ### 2. The Comfort Path
 *Cultured Whole Dairy, Wild Fish & Hearty Grains*
 
-![The Comfort Path Badge](assets/badge_triskelion_comfort_path.png)
+<p align="center">
+  <img src="assets/badge_triskelion_comfort_path.png" width="480" alt="The Comfort Path Badge">
+</p>
 
 A rich, satisfying pathway for lovers of creamy breakfasts and high-satiety bowls. It pairs cultured A2 cottage cheese and fermented Skyr yogurt with wild fish three times a week, pasture eggs, steel-cut oats, sweet potatoes, black beans, kale, berries, and nutritional yeast.
 
@@ -122,7 +126,9 @@ A rich, satisfying pathway for lovers of creamy breakfasts and high-satiety bowl
 ### 3. The Harvest Path
 *Botanical Abundance, Pasture Eggs & Minimal Fish (1–2x/week)*
 
-![The Harvest Path Badge](assets/badge_triskelion_harvest_path.png)
+<p align="center">
+  <img src="assets/badge_triskelion_harvest_path.png" width="480" alt="The Harvest Path Badge">
+</p>
 
 A plant-forward pathway for egg lovers and those who prefer minimal fish. It anchors daily meals on pasture eggs, lentils, black beans, chickpeas, sweet potatoes, greens, pepitas, tahini, avocado, and nutritional yeast—with fish enjoyed just once or twice a week as a simple marine stack.
 
@@ -133,7 +139,9 @@ A plant-forward pathway for egg lovers and those who prefer minimal fish. It anc
 ### 4. The Monk's Path
 *Fast 4-Ingredient Whole-Food Bowls for Minimalist Seasons*
 
-![The Monk's Path Badge](assets/badge_triskelion_monk_path.png)
+<p align="center">
+  <img src="assets/badge_triskelion_monk_path.png" width="480" alt="The Monk's Path Badge">
+</p>
 
 A high-speed pathway for busy workweeks, travel, and minimalists who want zero kitchen friction. It focuses on a clean 4-ingredient bowl matrix (wild salmon/sardines + orange sweet potato + kale + blackberries/avocado) paired with pasture eggs and nutritional yeast for 10-minute prep.
 
