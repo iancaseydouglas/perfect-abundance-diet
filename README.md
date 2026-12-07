@@ -1,10 +1,10 @@
 # The Perfect Abundance Modular Diet
 
-<p align="center">
-  <img src="assets/badge_triskelion_master_perfect_abundance.png" width="240" alt="The Perfect Abundance Master Emblem">
-</p>
-
 > **The Perfect Abundance Modular Diet** grows out of the philosophy of eating intact, unprocessed foods as nature intended. By cultivating **The Nine Source Baskets** in a single weekly grocery trip, you nourish a shared household ecosystem where family members can branch into or rotate their own **Nutritional Pathway** between **The Ocean Path**, **The Comfort Path**, **The Harvest Path**, and **The Monk's Path**. Every pathway yields full daily vitality across **The Four Pillars** (Complete Protein, Essential Fatty Acids, Essential Minerals, and Essential Vitamins) to sustain lasting health and flourish with total culinary freedom.
+
+> **Quick Links**:
+> - 📖 **[Read the Standalone Book Proposal & Structural Roadmap](perfect-abundance-book-proposal.md)**
+> - 📊 **[Jump to 7-Day Four-Pillar Nutritional Audit](#7-day-daily-equivalent-comprehensive-audit-single-pathway-weekly-cycles)**
 
 ---
 
@@ -15,6 +15,9 @@ What if optimal human health wasn't about counting calories, eliminating entire 
 **The Perfect Abundance Modular Diet** offers a liberating alternative rooted in evolutionary physiology: **our bodies are designed to flourish on intact, unprocessed foods as nature created them**. Long before industrial processing fragmented our food supply, human health depended on rich natural food matrices that delivered complete nourishment in harmony with our biology.
 
 By stocking your kitchen with **The Nine Source Baskets** in a single weekly grocery run, you create an effortless foundation for your entire household. From that one shared cart, every family member can follow or rotate their own **Nutritional Pathway**—hitting complete daily coverage across **The Four Pillars** without cooking separate dinners or managing conflicting diets.
+
+![The Perfect Abundance Ecosystem](assets/infographic_master_ecosystem_cyclic.png)
+
 
 ---
 
@@ -38,7 +41,7 @@ To guarantee full nourishment, every meal framework is measured against **The Fo
 
 1. **Pillar 1: Complete Protein**
    * *The Focus*: 85g–95g+ of complete, digestible protein daily for muscle recovery and metabolic strength.
-   * *Whole Food Sources*: Plankton-eating fish, oysters, mussels, pasture-raised eggs, cultured A2 cottage cheese, Skyr yogurt, lentils, black beans, chickpeas, seeds, and nutritional yeast.
+   * *Whole Food Sources*: Plankton-eating fish, oysters, mussels, pasture-raised eggs, cultured A2 cottage cheese, Skyr yogurt, lentils, black beans, chickpeas, and seeds.
 
 2. **Pillar 2: Essential Fatty Acids**
    * *The Focus*: Natural pre-formed EPA & DHA Omega-3s plus healthy monounsaturated fats for cellular and cognitive health.
@@ -61,6 +64,7 @@ To keep meal planning intuitive, the methodology separates **How You Shop** from
 ### Tier 1: How You Shop (The Nine Source Baskets)
 
 ![The Nine Source Baskets](assets/infographic_nine_source_baskets.png)
+
 
 You shop by filling up **The Nine Source Baskets** in a single weekly grocery trip. This single cart forms a shared foundation for the entire household.
 
@@ -93,51 +97,37 @@ Vascular and longevity boosters that support circulation and cellular health. Co
 
 ---
 
-### Tier 2: How You Eat (Flexible Pathways for the Whole Household)
+## Tier 2: How You Eat (Flexible Pathways for the Whole Household)
 
 You shop by filling up **The Nine Source Baskets** once per week. From that single shared grocery cart, each family member can select their own **Nutritional Pathway** based on personal taste—or rotate pathways from week to week as schedules and cravings change.
 
 ### 1. The Ocean Path
-*Pure Seafood, Pasture Eggs & Vibrant Plants (100% Dairy-Free)*
+![The Ocean Path](assets/infographic_path_ocean.png)
 
-![The Ocean Path Badge](assets/badge_triskelion_ocean_path.png)
+*Pure Seafood, Pasture Eggs & Vibrant Plants (100% Dairy-Free)*
 
 An empowering, high-protein pathway for seafood lovers and dairy-free eaters who want to avoid cottage cheese and yogurt. It combines tinned sardines, oysters, wild salmon fillets, pasture eggs, roasted sweet potatoes, kale, berries, avocado, tahini, nori wraps, and nutritional yeast.
 
-![The Ocean Path Visual Overview](assets/infographic_path_ocean.png)
-
----
-
 ### 2. The Comfort Path
-*Cultured Whole Dairy, Wild Fish & Hearty Grains*
+![The Comfort Path](assets/infographic_path_comfort.png)
 
-![The Comfort Path Badge](assets/badge_triskelion_comfort_path.png)
+*Cultured Whole Dairy, Wild Fish & Hearty Grains*
 
 A rich, satisfying pathway for lovers of creamy breakfasts and high-satiety bowls. It pairs cultured A2 cottage cheese and fermented Skyr yogurt with wild fish three times a week, pasture eggs, steel-cut oats, sweet potatoes, black beans, kale, berries, and nutritional yeast.
 
-![The Comfort Path Visual Overview](assets/infographic_path_comfort.png)
-
----
-
 ### 3. The Harvest Path
-*Botanical Abundance, Pasture Eggs & Minimal Fish (1–2x/week)*
+![The Harvest Path](assets/infographic_path_harvest.png)
 
-![The Harvest Path Badge](assets/badge_triskelion_harvest_path.png)
+*Botanical Abundance, Pasture Eggs & Minimal Fish (1–2x/week)*
 
 A plant-forward pathway for egg lovers and those who prefer minimal fish. It anchors daily meals on pasture eggs, lentils, black beans, chickpeas, sweet potatoes, greens, pepitas, tahini, avocado, and nutritional yeast—with fish enjoyed just once or twice a week as a simple marine stack.
 
-![The Harvest Path Visual Overview](assets/infographic_path_harvest.png)
-
----
-
 ### 4. The Monk's Path
+![The Monk's Path](assets/infographic_path_monk.png)
+
 *Fast 4-Ingredient Whole-Food Bowls for Minimalist Seasons*
 
-![The Monk's Path Badge](assets/badge_triskelion_monk_path.png)
-
 A high-speed pathway for busy workweeks, travel, and minimalists who want zero kitchen friction. It focuses on a clean 4-ingredient bowl matrix (wild salmon/sardines + orange sweet potato + kale + blackberries/avocado) paired with pasture eggs and nutritional yeast for 10-minute prep.
-
-![The Monk's Path Visual Overview](assets/infographic_path_monk.png)
 
 ---
 
@@ -166,7 +156,7 @@ To demonstrate complete coverage, every pathway is measured across all four pill
 | **Vitamin D3** | 600–1,000 IU | **650.0 IU** *(Weekly Avg)* | **620.0 IU** *(Weekly Avg)* | **600.0 IU** *(Weekly Avg)* | **100% PASS** |
 | **Choline** | 550 mg | **595.1 mg** *(108% AI)* | **573.4 mg** *(104% AI)* | **555.0 mg** *(101% AI)* | **100% PASS** |
 | **Vitamin A (RAE)** | 900 mcg | **2,799.1 mcg** *(311% RDA)* | **2,854.3 mcg** *(317% RDA)* | **2,818.0 mcg** *(313% RDA)* | **100% PASS** |
-| **Vitamin C** | 90 mg | **186.4 mg** *(207% RDA)* | **177.3 mg** *(197% RDA)* | **185.7 mg** *(197% RDA)* | **100% PASS** |
+| **Vitamin C** | 90 mg | **186.4 mg** *(207% RDA)* | **177.3 mg** *(197% RDA)* | **185.7 mg** *(206% RDA)* | **100% PASS** |
 | **Vitamin K1** | 120 mcg | **690.1 mcg** *(575% RDA)* | **672.2 mcg** *(560% RDA)* | **690.7 mcg** *(576% RDA)* | **100% PASS** |
 | **Folate (DFE)** | 400 mcg | **979.6 mcg** *(245% RDA)* | **843.9 mcg** *(211% RDA)* | **1,124.3 mcg** *(281% RDA)* | **100% PASS** |
 
@@ -177,6 +167,13 @@ To demonstrate complete coverage, every pathway is measured across all four pill
 The Perfect Abundance Modular Diet proves that achieving optimal health does not require rigid dogma, artificial supplements, or culinary friction. By returning to intact whole foods, stocking your kitchen with **The Nine Source Baskets**, and selecting the pathway that suits your household, you unlock full health with complete culinary freedom.
 
 ---
+
+---
+
+## 📖 Book Publishing Proposal & Structural Roadmap
+
+> **Standalone Document**: The complete book proposal and publisher roadmap is available as a dedicated standalone Markdown document:  
+> 👉 **[perfect-abundance-book-proposal.md](perfect-abundance-book-proposal.md)**
 
 # The Perfect Abundance Modular Diet: Book Publishing Proposal & Structural Roadmap
 
@@ -354,7 +351,7 @@ The book is structured into four distinct parts that guide the reader from the c
 
 #### Chapter 1: Returning to Nature’s Original Table
 * The Primacy of Unprocessed Foods: Why biology thrives on intact food matrices rather than synthetic isolates.
-* The Fragility Trap: How ultra-processed 'health foods' create hidden nutrient gaps.
+* The Fragility Trap: How ultra-processed "health foods" create hidden nutrient gaps.
 
 #### Chapter 2: Clean Power from Nature's Base
 * Harvesting at the Base of the Ocean Food Web: Plankton-eating fish and bivalves for peak EPA/DHA, Vitamin B12, complete protein, and bioavailable minerals.
